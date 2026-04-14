@@ -8,6 +8,6 @@ edition = "2021"
 [dependencies]
 npyz = "0.8"
 walkdir = "2"
-rand = "0.8.5"
+rand = "0.9.3"
 rayon = "1.10.0"
 clap = { version = "4.5.6", features = ["derive"] }
